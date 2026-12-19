@@ -1,0 +1,41 @@
+/* Shared portfolio navigation and proof, used by all public hiring pages. */
+.ed-nav-desktop{display:flex!important;align-items:center;gap:clamp(.7rem,1.65vw,1.6rem)}
+.ed-nav-desktop a,.ed-nav-mobile a,.ed-nav-mobile summary{display:flex;align-items:center;min-height:44px;font-size:.74rem;font-weight:800;letter-spacing:.085em;text-transform:uppercase;white-space:nowrap}
+.ed-nav-desktop a[aria-current="page"],.ed-nav-mobile a[aria-current="page"]{text-decoration:underline;text-underline-offset:.38em}
+.ed-nav-mobile{display:none;position:relative;z-index:4}
+.ed-nav-mobile summary{padding:0 .85rem;border:1px solid currentColor;border-radius:2px;cursor:pointer;list-style:none}
+.ed-nav-mobile summary::-webkit-details-marker{display:none}
+.ed-nav-mobile nav{display:grid!important;gap:0!important;position:absolute;top:calc(100% + .4rem);right:0;min-width:10rem;padding:.25rem .8rem;background:#fff9ee;color:#102a43;box-shadow:0 8px 30px #09172c45}
+.ed-nav-mobile:not([open]) nav{display:none!important}
+.audience-hero .ed-nav-mobile nav a{color:#102a43;text-shadow:none}
+.ed-nav-mobile :is(a,summary):focus-visible,.ed-nav-desktop a:focus-visible{outline:2px solid #c4674b;outline-offset:3px}
+.ed-proof{background:#f8f6f1;color:#102a43;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:clamp(1.1rem,3vw,2.6rem) max(5vw,calc((100vw - 1250px)/2));gap:1rem 1.6rem;border-bottom:1px solid #e0d8ce}
+.ed-proof div{padding:.25rem 0;display:grid;gap:.25rem}
+.ed-proof strong{font-family:Georgia,serif;font-size:clamp(1.2rem,2.3vw,2rem);line-height:1.12}
+.ed-proof span{font-size:.85rem;line-height:1.45}
+.timeless-feature{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;min-height:0}
+.timeless-feature .timeless-image{min-height:0;aspect-ratio:16/9}
+.timeless-feature .timeless-copy{padding:clamp(1.55rem,3.5vw,3.4rem)}
+.timeless-feature .timeless-copy h3{font-size:clamp(1.8rem,2.55vw,2.9rem)}
+.ai-film-feature .project-link{min-height:44px}
+.contact-section .contact-actions a{min-height:44px}
+@media(max-width:900px){.ed-nav-desktop{display:none!important}.ed-nav-mobile{display:block}}
+@media(max-width:700px){.timeless-feature{grid-template-columns:1fr}.ed-proof{grid-template-columns:1fr;gap:.45rem}.ed-proof div+div{border-top:1px solid #e0d8ce;padding-top:.65rem}.ed-proof div{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:.6rem}.ed-proof span{font-size:.76rem}}
+@media print{
+  .resume-document .resume-section{padding:.09in 0;break-inside:auto}
+  .resume-document .resume-section>h2,.resume-document .resume-two-column h2{margin:0 0 .07in;break-after:avoid}
+  .resume-document .resume-role{break-inside:avoid}
+  .resume-document .resume-role+.resume-role{margin-top:.1in}
+  .resume-document .resume-role-heading{margin-bottom:.04in}
+  .resume-document .resume-role li,.resume-document .resume-compact-list li{margin:.035in 0}
+  .resume-document .resume-section p{margin:.045in 0}
+  .resume-document #feature-films{break-before:page}
+}
+@media print{
+  .resume-document .resume-project-grid{gap:.045in .2in}
+  .resume-document .resume-project-grid>div{padding-bottom:.04in}
+  .resume-document .resume-section~.resume-section{padding-top:.065in;padding-bottom:.065in}
+  .resume-document .resume-project-grid h3{font-size:10pt}
+  .resume-document .resume-two-column h2{font-size:8.5pt}
+}
+@media print{.resume-document{zoom:.92}}
