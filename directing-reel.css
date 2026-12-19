@@ -1,0 +1,14 @@
+/* Portfolio reel: keep the audience hero and preserve a standard media player. */
+.audience-hero .ed-hero-actions{gap:.6rem;flex-wrap:wrap}
+.audience-hero .work-link.ed-reel-button{color:#102a43;background:#fff9ee;border-color:#fff9ee}
+.audience-hero .work-link.ed-reel-button:is(:hover,:focus-visible){background:#efd38e;border-color:#efd38e}
+.audience-hero .ed-hero-actions .work-link{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.audience-hero .ed-hero-actions .work-link:focus-visible,.ed-reel a:focus-visible,.ed-reel-player:focus-visible{outline:2px solid #efd38e;outline-offset:4px}
+.ed-reel{background:#102a43;color:#fff9ee;padding:clamp(2.6rem,6vw,5.25rem) max(1rem,5vw)}
+.ed-reel-content{max-width:960px;margin-inline:auto}
+.ed-reel .ed-reel-kicker{color:#efd38e}
+.ed-reel h2{color:inherit;font-family:Georgia,serif;font-size:clamp(2rem,5vw,4.25rem);line-height:1.1;margin:0 0 1.2rem}
+.ed-reel-player{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#f5f2e7;border:1px solid #fff9ee66}
+.ed-reel-fallback{margin:1rem 0 0;font-size:.9rem}
+.ed-reel-fallback a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.25em;color:#fff9ee}
+@media(max-width:400px){.audience-hero .ed-hero-actions .work-link{font-size:10px;padding-inline:11px;letter-spacing:.065em}}
