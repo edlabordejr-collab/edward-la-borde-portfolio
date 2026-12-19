@@ -39,3 +39,11 @@
   .resume-document .resume-two-column h2{font-size:8.5pt}
 }
 @media print{.resume-document{zoom:.92}}
+/* Ed La Borde's original transparent monogram; warm ivory keeps the mark legible over the audience photo. */
+.audience-hero .monogram.ed-hero-brand{box-sizing:border-box;flex:0 0 44px;width:44px;height:44px;border:1px solid #c5ac7a;border-radius:7px;background:#fff9ee}
+.ed-brand-logo{display:block;object-fit:contain;height:auto;flex:none}
+.ed-hero-brand .ed-brand-logo{width:34px}
+.site-header .brand.ed-inner-brand{gap:.55rem;min-height:44px;white-space:nowrap}
+.ed-inner-brand .ed-brand-logo{width:31px}
+.ed-hero-brand:focus-visible,.ed-inner-brand:focus-visible{outline:2px solid #c4674b;outline-offset:4px}
+@media(max-width:360px){.site-header .brand.ed-inner-brand{gap:.4rem;letter-spacing:.045em}.ed-inner-brand .ed-brand-logo{width:27px}}
