@@ -27,6 +27,27 @@
   <link rel="stylesheet" href="audience-hero.css">
   <link rel="stylesheet" href="portfolio-review.css?v=brand-6bb080b5">
   <link rel="stylesheet" href="directing-reel.css">
+  <style>
+    .timeless-feature.rttt-feature {grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);margin-bottom:clamp(2rem,4vw,4rem);background:#0a1c22;align-items:stretch}
+    .rttt-poster-panel {display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(1.35rem,3.5vw,3rem);background:radial-gradient(ellipse at 50% 45%,#21464b 0%,#0a1c22 72%)}
+    .rttt-poster {display:block;width:min(100%,385px);border:1px solid #b78a49;box-shadow:0 18px 44px rgba(0,0,0,.42);border-radius:2px;overflow:hidden}
+    .rttt-poster img {width:100%;height:auto;display:block;aspect-ratio:2/3}
+    .rttt-poster-caption {display:block;margin-top:.85rem;font-size:.7rem;letter-spacing:.1em;color:#e0bb79;font-weight:800;text-decoration:none}
+    .rttt-copy {padding:clamp(1.8rem,3.5vw,3.3rem);align-self:center}
+    .rttt-copy .project-meta {color:#d7aa69}
+    .rttt-copy .rttt-tagline {font:italic 1.15rem/1.35 Georgia,serif;color:#e8c891!important;margin:.7rem 0 .9rem!important}
+    .rttt-copy p:not(.project-meta):not(.rttt-tagline) {margin:1rem 0}
+    .rttt-copy .rttt-runtime {font-size:.92rem}
+    .rttt-trailer {display:block;position:relative;width:min(100%,420px);overflow:hidden;border:1px solid rgba(215,170,105,.45);background:#081418}
+    .rttt-trailer img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+    .rttt-trailer>span {display:flex;align-items:center;justify-content:center;gap:.6rem;padding:.65rem;background:#142d32;color:#f3ddb3;font-size:.7rem;font-weight:800;letter-spacing:.06em}
+    .rttt-links {display:flex;flex-wrap:wrap;gap:1rem 1.3rem;align-items:center;margin-top:1.35rem}
+    .rttt-links .project-link {font-size:.68rem}
+    .rttt-pitch-button {display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.1rem;background:#d7aa69;color:#0a1c22;font-weight:800;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;transition:background .2s}
+    .rttt-pitch-button:hover {background:#f2d396;color:#0a1c22}
+    .rttt-poster:focus-visible,.rttt-trailer:focus-visible,.rttt-pitch-button:focus-visible {outline:3px solid #f2d396;outline-offset:4px}
+    @media(max-width:760px){.timeless-feature.rttt-feature{grid-template-columns:1fr}.rttt-poster-panel{padding:1.5rem}.rttt-poster{width:min(100%,340px)}.rttt-copy{padding:1.65rem}.rttt-links{gap:1rem;align-items:flex-start;flex-direction:column}.rttt-trailer{width:100%}}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -57,19 +78,29 @@
         <p>Independent features, international documentaries, and AI-assisted films.</p>
       </div>
 
-      <article class="timeless-feature reveal" id="return-to-the-throne" aria-labelledby="return-to-the-throne-title" style="margin-bottom:clamp(2rem,4vw,4rem)">
-        <a class="timeless-image project-image" href="https://youtu.be/2ZjH2smNb4A" target="_blank" rel="noopener" aria-label="Watch the Return to the Throne series trailer on YouTube (opens in a new tab)" style="background:#080b10">
-          <img src="assets/images/return-to-the-throne-title.jpg" alt="Return to the Throne title in gold against a lush forest" width="1280" height="720" style="object-fit:contain;position:relative;z-index:1" loading="lazy">
-          <span aria-hidden="true" style="position:absolute;right:clamp(.8rem,3vw,2rem);bottom:clamp(.8rem,3vw,2rem);z-index:2;display:inline-flex;align-items:center;gap:.6rem;background:rgba(8,11,16,.88);color:#fff;padding:.85rem 1.1rem;border:1px solid rgba(255,255,255,.5);font-size:.73rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase"><span style="font-size:1.05rem;line-height:1">▶</span> Series trailer</span>
-        </a>
-        <div class="timeless-copy">
+      <article class="timeless-feature rttt-feature reveal" id="return-to-the-throne" aria-labelledby="return-to-the-throne-title">
+        <div class="rttt-poster-panel">
+          <a class="rttt-poster" href="assets/images/return-to-the-throne-poster.jpg" target="_blank" rel="noopener" aria-label="View the full Return to the Throne theatrical poster (opens in a new tab)">
+            <img src="assets/images/return-to-the-throne-poster.jpg" alt="Return to the Throne theatrical poster featuring Alphonse Walcott, Bianca, Malinda, Queen Mother Yaa Asantewaa, the Golden Stool and the Atlanta skyline" width="1024" height="1536" loading="lazy">
+          </a>
+          <a class="rttt-poster-caption" href="assets/images/return-to-the-throne-poster.jpg" target="_blank" rel="noopener">VIEW FULL POSTER <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="timeless-copy rttt-copy">
           <p class="project-meta">Featured episodic drama · Writer / Producer / Director · 2026</p>
           <h3 id="return-to-the-throne-title">Return to the Throne</h3>
+          <p class="rttt-tagline">The past is calling us home.</p>
           <p>The legacy of Ghana’s sacred Golden Stool collides with a modern struggle for power across West Africa, the Caribbean and Atlanta. A cinematic action-adventure series where history, identity and betrayal converge.</p>
-          <p>45-minute pilot completed · AI-assisted production · A Timeless Series by Edward La Borde, Jr.</p>
-          <a class="project-link" href="https://youtu.be/2ZjH2smNb4A" target="_blank" rel="noopener">Watch the series trailer <span aria-hidden="true">↗</span></a>
-          <br><a class="project-link" href="mailto:edlaborde@me.com?subject=Private%20screener%20request%20%E2%80%94%20Return%20to%20the%20Throne" style="margin-top:1.15rem">Request a private screener <span aria-hidden="true">↗</span></a>
-          <br><a class="project-link" href="creative-ai/index.html#return-to-the-throne-case" style="margin-top:1.15rem">Explore the production workflow <span aria-hidden="true">→</span></a>
+          <p class="rttt-runtime">45-minute pilot completed · AI-assisted production · A Timeless Series by Edward La Borde, Jr.</p>
+          <a class="rttt-trailer" href="https://youtu.be/2ZjH2smNb4A" target="_blank" rel="noopener" aria-label="Watch the Return to the Throne series trailer on YouTube (opens in a new tab)">
+            <img src="assets/images/return-to-the-throne-title.jpg" alt="Return to the Throne gold title card" width="1280" height="720" loading="lazy">
+            <span><span aria-hidden="true">▶</span> WATCH SERIES TRAILER <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="rttt-links">
+            <a class="rttt-pitch-button" href="assets/docs/return-to-the-throne-pitch-deck.pdf" target="_blank" rel="noopener">View series pitch deck <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="assets/docs/return-to-the-throne-one-page-pitch.pdf" target="_blank" rel="noopener">One-page pitch (PDF) <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="mailto:edlaborde@me.com?subject=Private%20screener%20request%20%E2%80%94%20Return%20to%20the%20Throne">Request a private screener <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="creative-ai/index.html#return-to-the-throne-case">Explore the production workflow <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </article>
 
